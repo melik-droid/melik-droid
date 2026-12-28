@@ -9,7 +9,11 @@ from html import escape
 import json
 import os
 from pathlib import Path
+import sys
 from urllib.request import Request, urlopen
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from theme import write
 
 ROOT = Path(__file__).resolve().parent.parent
 USER = "melik-droid"
@@ -137,7 +141,5 @@ if __name__ == "__main__":
     stats = collect()
     svg = render(stats, datetime.now(timezone.utc).strftime("%Y-%m-%d"))
     target = ROOT / "assets" / "stats.svg"
-    temporary = target.with_suffix(".tmp")
-    temporary.write_text(svg, encoding="utf-8")
-    temporary.replace(target)
+    write(target, svg)
     print(f"Updated activity card: {stats['total']} contributions, {stats['stars']} stars")

@@ -6,15 +6,16 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pixel import INK, MUTED
+from theme import write
 
 ROOT = Path(__file__).resolve().parent.parent
 ACCENT = "#9EB1FF"
 
 
 def typing():
-    roles = ["Full-stack developer", "Blockchain developer", "Computer vision builder"]
+    roles = ["Full-stack developer", "Mobile app developer", "Final-year CE student"]
     parts = ['''<svg xmlns="http://www.w3.org/2000/svg" width="560" height="64" viewBox="0 0 560 64" role="img" aria-labelledby="title">
-<title id="title">Full-stack developer · Blockchain developer · Computer vision builder</title>
+<title id="title">Full-stack developer · Mobile app developer · Final-year CE student</title>
 <style>
 text { font-family: 'Courier New',monospace; font-size: 25px; fill: #9EB1FF; }
 .extra { display:none; }
@@ -42,9 +43,9 @@ text { font-family: 'Courier New',monospace; font-size: 25px; fill: #9EB1FF; }
 
 
 TICKER = [("OPEN TO WORK", "#B6C8EC"), ("GEBZE, TÜRKİYE", MUTED),
-          ("BLOCKSCOUT PRIZE @ ETHGLOBAL PRAGUE", INK), ("ENS PRIZE @ ETHROME", INK),
-          ("GTU BLOCKCHAIN · SOFTWARE VP", INK), ("SOLIDITY", MUTED), ("TYPESCRIPT", MUTED),
-          ("PYTHON", MUTED), ("REACT NATIVE", MUTED), ("YOLOv8", MUTED), ("SPRING BOOT", MUTED)]
+          ("WEB AND MOBILE APPS", INK), ("SPRING 2027 CO-OP", INK),
+          ("INTERNSHIP", INK), ("PART-TIME", INK), ("FLUTTER", MUTED), ("TYPESCRIPT", MUTED),
+          ("REACT NATIVE", MUTED), ("SPRING BOOT", MUTED), ("PYTHON", MUTED), ("SOLIDITY", MUTED)]
 TICKER_CHAR = 7.8  # 13px monospace advance, enforced with textLength
 
 
@@ -100,5 +101,5 @@ if __name__ == "__main__":
              "linkedin.svg": badge("LinkedIn", "in", 109),
              "email.svg": badge("Email", "@", 92)}
     for name, content in files.items():
-        (assets / name).write_text(content, encoding="utf-8")
+        write(assets / name, content)
         print(f"Generated assets/{name}")

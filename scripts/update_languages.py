@@ -10,7 +10,11 @@ from html import escape
 import json
 import os
 from pathlib import Path
+import sys
 from urllib.request import Request, urlopen
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from theme import write
 
 ROOT = Path(__file__).resolve().parent.parent
 USER = "melik-droid"
@@ -95,7 +99,5 @@ if __name__ == "__main__":
     svg = render(totals, count, datetime.now(timezone.utc).strftime("%Y-%m-%d"))
     target = ROOT / "assets" / "languages.svg"
     target.parent.mkdir(exist_ok=True)
-    temporary = target.with_suffix(".tmp")
-    temporary.write_text(svg, encoding="utf-8")
-    temporary.replace(target)
+    write(target, svg)
     print(f"Updated language card from {count} public repositories")

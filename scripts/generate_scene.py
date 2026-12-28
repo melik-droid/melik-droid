@@ -12,41 +12,42 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pixel import ACCENT, BG, ICONS, INK, MUG, PLANT, icon, sprite
+from theme import write
 
 ROOT = Path(__file__).resolve().parent.parent
 
 # Edit these to change what the little terminal says.
-NOW = [("building", "web3 · vision · apps"), ("learning", "Bayesian inference"),
-       ("stack", "TS, Solidity, Python"), ("based", "Gebze, Türkiye"), ("status", "open to work")]
+NOW = [("building", "Melfi, a finance app"), ("capstone", "volatility spillover"),
+       ("stack", "TS, Dart, Python"), ("based", "Gebze, Türkiye"), ("status", "open to work")]
 
 CHAR = 10.2  # monospace advance at 17px; text is forced to this width with textLength
 
 # Code that scrolls up beside the monitor, loosely based on things I've built.
 CODE = [
-    "contract ChronoTrade {",
-    "  mapping(address=>uint) t;",
-    "  function trade(uint id)",
-    "    external {",
-    "    require(t[msg.sender]);",
-    "    emit Traded(id);",
-    "  }",
+    "class Account {",
+    "  final String name;",
+    "  final int cents;",
+    "  int after(int spent) =>",
+    "      cents - spent;",
     "}",
     "",
-    "const res = await fetch(u);",
-    "const win = brawl(a, b);",
-    "if (win) mintBadge(ens);",
+    "const ride = await join(i);",
+    "io.emit('joined', ride);",
     "",
-    'model = YOLO("ppe.pt")',
-    "for f in camera.stream():",
-    "    hits = model(f)[0]",
-    "    alert(hits.no_helmet)",
+    "for sector in sectors:",
+    "    vol = model(sector)",
+    "    loss = error(vol, real)",
     "",
+    '@GetMapping("/scenarios")',
+    "return parser.read(story);",
+    "",
+    "$ flutter build web",
     "$ git push origin main",
     "$ docker compose up -d",
     "",
 ]
 CODE_CHAR, CODE_LINE = 7.8, 19  # 13px monospace advance and line height
-KEYWORDS = {"contract", "mapping", "function", "external", "require", "emit", "const", "await",
+KEYWORDS = {"class", "final", "int", "String", "return", "contract", "mapping", "function", "external", "require", "emit", "const", "await",
             "if", "for", "in", "address", "uint"}
 
 
@@ -218,5 +219,5 @@ if __name__ == "__main__":
         files[f"pixel/{name}.svg"] = icon(art, name.replace("-", " "), 24,
                                           pulse() if name == "dot-now" else "")
     for name, content in files.items():
-        (assets / name).write_text(content, encoding="utf-8")
+        write(assets / name, content)
         print(f"Generated assets/{name}")
