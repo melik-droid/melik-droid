@@ -4,33 +4,33 @@
 <rect width="480" height="428" rx="12" fill="#FCFCFD"/>
 <g font-family="Arial,Helvetica,sans-serif">
 <text x="24" y="38" fill="#1C2024" font-size="22" font-weight="700">Languages in my repos</text>
-<text x="24" y="63" fill="#60646C" font-size="14">22 public source repos · code bytes</text>
-<rect x="24.000" y="84" width="208.489" height="12" fill="#3A5BC7"/>
+<text x="24" y="63" fill="#60646C" font-size="14">23 public source repos · code bytes</text>
+<rect x="24.000" y="84" width="207.635" height="12" fill="#3A5BC7"/>
 <circle cx="30" cy="124" r="5" fill="#3A5BC7"/>
 <text x="46" y="130" fill="#1C2024" font-size="19">Dart</text>
-<text x="456" y="130" text-anchor="end" fill="#60646C" font-size="19">48.3%</text>
-<rect x="232.489" y="84" width="89.161" height="12" fill="#7C95E8"/>
+<text x="456" y="130" text-anchor="end" fill="#60646C" font-size="19">48.1%</text>
+<rect x="231.635" y="84" width="88.796" height="12" fill="#7C95E8"/>
 <circle cx="30" cy="162" r="5" fill="#7C95E8"/>
 <text x="46" y="168" fill="#1C2024" font-size="19">JavaScript</text>
 <text x="456" y="168" text-anchor="end" fill="#60646C" font-size="19">20.6%</text>
-<rect x="321.650" y="84" width="41.148" height="12" fill="#5B7DB1"/>
+<rect x="320.430" y="84" width="42.751" height="12" fill="#5B7DB1"/>
 <circle cx="30" cy="200" r="5" fill="#5B7DB1"/>
 <text x="46" y="206" fill="#1C2024" font-size="19">Python</text>
-<text x="456" y="206" text-anchor="end" fill="#60646C" font-size="19">9.5%</text>
-<rect x="362.799" y="84" width="21.851" height="12" fill="#3F8399"/>
+<text x="456" y="206" text-anchor="end" fill="#60646C" font-size="19">9.9%</text>
+<rect x="363.181" y="84" width="21.761" height="12" fill="#3F8399"/>
 <circle cx="30" cy="238" r="5" fill="#3F8399"/>
 <text x="46" y="244" fill="#1C2024" font-size="19">TypeScript</text>
-<text x="456" y="244" text-anchor="end" fill="#60646C" font-size="19">5.1%</text>
-<rect x="384.650" y="84" width="21.773" height="12" fill="#3F7D58"/>
+<text x="456" y="244" text-anchor="end" fill="#60646C" font-size="19">5.0%</text>
+<rect x="384.942" y="84" width="21.684" height="12" fill="#3F7D58"/>
 <circle cx="30" cy="276" r="5" fill="#3F7D58"/>
 <text x="46" y="282" fill="#1C2024" font-size="19">PHP</text>
 <text x="456" y="282" text-anchor="end" fill="#60646C" font-size="19">5.0%</text>
-<rect x="406.423" y="84" width="20.485" height="12" fill="#8B8D98"/>
+<rect x="406.626" y="84" width="20.401" height="12" fill="#8B8D98"/>
 <circle cx="30" cy="314" r="5" fill="#8B8D98"/>
 <text x="46" y="320" fill="#1C2024" font-size="19">C</text>
 <text x="456" y="320" text-anchor="end" fill="#60646C" font-size="19">4.7%</text>
-<rect x="426.908" y="84" width="29.092" height="12" fill="#A9ACB8"/>
+<rect x="427.027" y="84" width="28.973" height="12" fill="#A9ACB8"/>
 <circle cx="30" cy="352" r="5" fill="#A9ACB8"/>
 <text x="46" y="358" fill="#1C2024" font-size="19">Other</text>
 <text x="456" y="358" text-anchor="end" fill="#60646C" font-size="19">6.7%</text>
-<text x="24" y="407" fill="#60646C" font-size="13">Updated 2026-12-30 · refreshed daily</text></g></svg>
+<text x="24" y="407" fill="#60646C" font-size="13">Updated 2026-12-31 · refreshed daily</text></g></svg>
